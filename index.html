@@ -6,1105 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BEM Stikep PPNI Jabar</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <style>
-      /*! tailwindcss v3.0.23 | MIT License | https://tailwindcss.com*/
-      *,
-      :after,
-      :before {
-        box-sizing: border-box;
-        border: 0 solid #e5e7eb;
-      }
-      :after,
-      :before {
-        --tw-content: "";
-      }
-      html {
-        line-height: 1.5;
-        -webkit-text-size-adjust: 100%;
-        -moz-tab-size: 4;
-        -o-tab-size: 4;
-        tab-size: 4;
-        font-family:
-          ui-sans-serif,
-          system-ui,
-          -apple-system,
-          BlinkMacSystemFont,
-          Segoe UI,
-          Roboto,
-          Helvetica Neue,
-          Arial,
-          Noto Sans,
-          sans-serif,
-          Apple Color Emoji,
-          Segoe UI Emoji,
-          Segoe UI Symbol,
-          Noto Color Emoji;
-      }
-      body {
-        margin: 0;
-        line-height: inherit;
-      }
-      hr {
-        height: 0;
-        color: inherit;
-        border-top-width: 1px;
-      }
-      abbr:where([title]) {
-        -webkit-text-decoration: underline dotted;
-        text-decoration: underline dotted;
-      }
-      h1,
-      h2,
-      h3,
-      h4,
-      h5,
-      h6 {
-        font-size: inherit;
-        font-weight: inherit;
-      }
-      a {
-        color: inherit;
-        text-decoration: inherit;
-      }
-      b,
-      strong {
-        font-weight: bolder;
-      }
-      code,
-      kbd,
-      pre,
-      samp {
-        font-family:
-          ui-monospace,
-          SFMono-Regular,
-          Menlo,
-          Monaco,
-          Consolas,
-          Liberation Mono,
-          Courier New,
-          monospace;
-        font-size: 1em;
-      }
-      small {
-        font-size: 80%;
-      }
-      sub,
-      sup {
-        font-size: 75%;
-        line-height: 0;
-        position: relative;
-        vertical-align: initial;
-      }
-      sub {
-        bottom: -0.25em;
-      }
-      sup {
-        top: -0.5em;
-      }
-      table {
-        text-indent: 0;
-        border-color: inherit;
-        border-collapse: collapse;
-      }
-      button,
-      input,
-      optgroup,
-      select,
-      textarea {
-        font-family: inherit;
-        font-size: 100%;
-        line-height: inherit;
-        color: inherit;
-        margin: 0;
-        padding: 0;
-      }
-      button,
-      select {
-        text-transform: none;
-      }
-      [type="button"],
-      [type="reset"],
-      [type="submit"],
-      button {
-        -webkit-appearance: button;
-        background-color: initial;
-        background-image: none;
-      }
-      :-moz-focusring {
-        outline: auto;
-      }
-      :-moz-ui-invalid {
-        box-shadow: none;
-      }
-      progress {
-        vertical-align: initial;
-      }
-      ::-webkit-inner-spin-button,
-      ::-webkit-outer-spin-button {
-        height: auto;
-      }
-      [type="search"] {
-        -webkit-appearance: textfield;
-        outline-offset: -2px;
-      }
-      ::-webkit-search-decoration {
-        -webkit-appearance: none;
-      }
-      ::-webkit-file-upload-button {
-        -webkit-appearance: button;
-        font: inherit;
-      }
-      summary {
-        display: list-item;
-      }
-      blockquote,
-      dd,
-      dl,
-      figure,
-      h1,
-      h2,
-      h3,
-      h4,
-      h5,
-      h6,
-      hr,
-      p,
-      pre {
-        margin: 0;
-      }
-      fieldset {
-        margin: 0;
-      }
-      fieldset,
-      legend {
-        padding: 0;
-      }
-      menu,
-      ol,
-      ul {
-        list-style: none;
-        margin: 0;
-        padding: 0;
-      }
-      textarea {
-        resize: vertical;
-      }
-      input::-moz-placeholder,
-      textarea::-moz-placeholder {
-        opacity: 1;
-        color: #9ca3af;
-      }
-      input:-ms-input-placeholder,
-      textarea:-ms-input-placeholder {
-        opacity: 1;
-        color: #9ca3af;
-      }
-      input::placeholder,
-      textarea::placeholder {
-        opacity: 1;
-        color: #9ca3af;
-      }
-      [role="button"],
-      button {
-        cursor: pointer;
-      }
-      :disabled {
-        cursor: default;
-      }
-      audio,
-      canvas,
-      embed,
-      iframe,
-      img,
-      object,
-      svg,
-      video {
-        display: block;
-        vertical-align: middle;
-      }
-      img,
-      video {
-        max-width: 100%;
-        height: auto;
-      }
-      [hidden] {
-        display: none;
-      }
-      *,
-      :after,
-      :before {
-        --tw-translate-x: 0;
-        --tw-translate-y: 0;
-        --tw-rotate: 0;
-        --tw-skew-x: 0;
-        --tw-skew-y: 0;
-        --tw-scale-x: 1;
-        --tw-scale-y: 1;
-        --tw-pan-x: ;
-        --tw-pan-y: ;
-        --tw-pinch-zoom: ;
-        --tw-scroll-snap-strictness: proximity;
-        --tw-ordinal: ;
-        --tw-slashed-zero: ;
-        --tw-numeric-figure: ;
-        --tw-numeric-spacing: ;
-        --tw-numeric-fraction: ;
-        --tw-ring-inset: ;
-        --tw-ring-offset-width: 0px;
-        --tw-ring-offset-color: #fff;
-        --tw-ring-color: #3b82f680;
-        --tw-ring-offset-shadow: 0 0 #0000;
-        --tw-ring-shadow: 0 0 #0000;
-        --tw-shadow: 0 0 #0000;
-        --tw-shadow-colored: 0 0 #0000;
-        --tw-blur: ;
-        --tw-brightness: ;
-        --tw-contrast: ;
-        --tw-grayscale: ;
-        --tw-hue-rotate: ;
-        --tw-invert: ;
-        --tw-saturate: ;
-        --tw-sepia: ;
-        --tw-drop-shadow: ;
-        --tw-backdrop-blur: ;
-        --tw-backdrop-brightness: ;
-        --tw-backdrop-contrast: ;
-        --tw-backdrop-grayscale: ;
-        --tw-backdrop-hue-rotate: ;
-        --tw-backdrop-invert: ;
-        --tw-backdrop-opacity: ;
-        --tw-backdrop-saturate: ;
-        --tw-backdrop-sepia: ;
-      }
-      .container {
-        width: 87%;
-        margin-right: auto;
-        margin-left: auto;
-        padding-right: 16px;
-        padding-left: 16px;
-      }
-      @media (min-width: 640px) {
-        .container {
-          max-width: 640px;
-        }
-      }
-      @media (min-width: 768px) {
-        .container {
-          max-width: 768px;
-        }
-      }
-      @media (min-width: 1024px) {
-        .container {
-          max-width: 1024px;
-        }
-      }
-      @media (min-width: 1280px) {
-        .container {
-          max-width: 1280px;
-        }
-      }
-      @media (min-width: 1320px) {
-        .container {
-          max-width: 1320px;
-        }
-      }
-      .fixed {
-        position: fixed;
-      }
-      .absolute {
-        position: absolute;
-      }
-      .relative {
-        position: relative;
-      }
-      .top-0 {
-        top: 0;
-      }
-      .left-0 {
-        left: 0;
-      }
-      .right-4 {
-        right: 1rem;
-      }
-      .top-full {
-        top: 100%;
-      }
-      .bottom-0 {
-        bottom: 0;
-      }
-      .left-1\/2 {
-        left: 50%;
-      }
-      .bottom-4 {
-        bottom: 1rem;
-      }
-      .z-10 {
-        z-index: 10;
-      }
-      .z-\[9999\] {
-        z-index: 9999;
-      }
-      .mx-8 {
-        margin-left: 2rem;
-        margin-right: 2rem;
-      }
-      .mx-auto {
-        margin-left: auto;
-        margin-right: auto;
-      }
-      .mx-4 {
-        margin-left: 1rem;
-        margin-right: 1rem;
-      }
-      .mt-3 {
-        margin-top: 0.75rem;
-      }
-      .mr-2 {
-        margin-right: 0.5rem;
-      }
-      .ml-2 {
-        margin-left: 0.5rem;
-      }
-      .mt-1 {
-        margin-top: 0.25rem;
-      }
-      .mb-5 {
-        margin-bottom: 1.25rem;
-      }
-      .mb-10 {
-        margin-bottom: 2.5rem;
-      }
-      .mt-10 {
-        margin-top: 2.5rem;
-      }
-      .mb-3 {
-        margin-bottom: 0.75rem;
-      }
-      .mb-4 {
-        margin-bottom: 1rem;
-      }
-      .mb-6 {
-        margin-bottom: 1.5rem;
-      }
-      .mr-3 {
-        margin-right: 0.75rem;
-      }
-      .mb-16 {
-        margin-bottom: 4rem;
-      }
-      .mb-2 {
-        margin-bottom: 0.5rem;
-      }
-      .mb-12 {
-        margin-bottom: 3rem;
-      }
-      .mt-5 {
-        margin-top: 1.25rem;
-      }
-      .mb-8 {
-        margin-bottom: 2rem;
-      }
-      .mt-2 {
-        margin-top: 0.5rem;
-      }
-      .block {
-        display: block;
-      }
-      .inline-block {
-        display: inline-block;
-      }
-      .flex {
-        display: flex;
-      }
-      .hidden {
-        display: none;
-      }
-      .h-5 {
-        height: 1.25rem;
-      }
-      .h-4 {
-        height: 1rem;
-      }
-      .h-9 {
-        height: 2.25rem;
-      }
-      .h-32 {
-        height: 8rem;
-      }
-      .h-14 {
-        height: 3.5rem;
-      }
-      .w-full {
-        width: 100%;
-      }
-      .w-9 {
-        width: 2.25rem;
-      }
-      .w-4 {
-        width: 1rem;
-      }
-      .w-14 {
-        width: 3.5rem;
-      }
-      .w-5 {
-        width: 1.25rem;
-      }
-      .max-w-\[250px\] {
-        max-width: 250px;
-      }
-      .max-w-full {
-        max-width: 100%;
-      }
-      .max-w-md {
-        max-width: 28rem;
-      }
-      .max-w-xl {
-        max-width: 36rem;
-      }
-      .max-w-\[120px\] {
-        max-width: 120px;
-      }
-      .origin-top-left {
-        transform-origin: top left;
-      }
-      .origin-bottom-left {
-        transform-origin: bottom left;
-      }
-      .-translate-x-1\/2 {
-        --tw-translate-x: -50%;
-      }
-      .-translate-x-1\/2,
-      .rotate-45 {
-        transform: translate(var(--tw-translate-x), var(--tw-translate-y))
-          rotate(var(--tw-rotate)) skewX(var(--tw-skew-x))
-          skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x))
-          scaleY(var(--tw-scale-y));
-      }
-      .rotate-45 {
-        --tw-rotate: 45deg;
-      }
-      .transform {
-        transform: translate(var(--tw-translate-x), var(--tw-translate-y))
-          rotate(var(--tw-rotate)) skewX(var(--tw-skew-x))
-          skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x))
-          scaleY(var(--tw-scale-y));
-      }
-      .cursor-pointer {
-        cursor: pointer;
-      }
-      .flex-wrap {
-        flex-wrap: wrap;
-      }
-      .items-center {
-        align-items: center;
-      }
-      .justify-center {
-        justify-content: center;
-      }
-      .justify-between {
-        justify-content: space-between;
-      }
-      .self-end {
-        align-self: flex-end;
-      }
-      .self-center {
-        align-self: center;
-      }
-      .overflow-hidden {
-        overflow: hidden;
-      }
-      .scroll-smooth {
-        scroll-behavior: smooth;
-      }
-      .truncate {
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
-      }
-      .rounded-lg {
-        border-radius: 0.5rem;
-      }
-      .rounded-full {
-        border-radius: 9999px;
-      }
-      .rounded-md {
-        border-radius: 0.375rem;
-      }
-      .rounded-xl {
-        border-radius: 0.75rem;
-      }
-      .border {
-        border-width: 1px;
-      }
-      .border-t {
-        border-top-width: 1px;
-      }
-      .border-t-2 {
-        border-top-width: 2px;
-      }
-      .border-l-2 {
-        border-left-width: 2px;
-      }
-      .border-slate-300 {
-        --tw-border-opacity: 1;
-        border-color: rgb(203 213 225 / var(--tw-border-opacity));
-      }
-      .border-slate-700 {
-        --tw-border-opacity: 1;
-        border-color: rgb(51 65 85 / var(--tw-border-opacity));
-      }
-      .bg-transparent {
-        background-color: initial;
-      }
-      .bg-white {
-        --tw-bg-opacity: 1;
-        background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-      }
-      .bg-slate-500 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(100 116 139 / var(--tw-bg-opacity));
-      }
-      .bg-primary {
-        --tw-bg-opacity: 1;
-        background-color: rgb(20 184 166 / var(--tw-bg-opacity));
-      }
-      .bg-slate-100 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(241 245 249 / var(--tw-bg-opacity));
-      }
-      .bg-slate-800 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(30 41 59 / var(--tw-bg-opacity));
-      }
-      .bg-slate-200 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(226 232 240 / var(--tw-bg-opacity));
-      }
-      .bg-dark {
-        --tw-bg-opacity: 1;
-        background-color: rgb(15 23 42 / var(--tw-bg-opacity));
-      }
-      .fill-current {
-        fill: currentColor;
-      }
-      .p-1 {
-        padding: 0.25rem;
-      }
-      .p-4 {
-        padding: 1rem;
-      }
-      .p-3 {
-        padding: 0.75rem;
-      }
-      .px-4 {
-        padding-left: 1rem;
-        padding-right: 1rem;
-      }
-      .py-6 {
-        padding-top: 1.5rem;
-        padding-bottom: 1.5rem;
-      }
-      .py-5 {
-        padding-top: 1.25rem;
-        padding-bottom: 1.25rem;
-      }
-      .py-2 {
-        padding-top: 0.5rem;
-        padding-bottom: 0.5rem;
-      }
-      .py-3 {
-        padding-top: 0.75rem;
-        padding-bottom: 0.75rem;
-      }
-      .px-8 {
-        padding-left: 2rem;
-        padding-right: 2rem;
-      }
-      .py-4 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-      .py-8 {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-      }
-      .px-6 {
-        padding-left: 1.5rem;
-        padding-right: 1.5rem;
-      }
-      .pl-8 {
-        padding-left: 2rem;
-      }
-      .pt-36 {
-        padding-top: 9rem;
-      }
-      .pb-32 {
-        padding-bottom: 8rem;
-      }
-      .pb-16 {
-        padding-bottom: 4rem;
-      }
-      .pt-24 {
-        padding-top: 6rem;
-      }
-      .pb-12 {
-        padding-bottom: 3rem;
-      }
-      .pt-10 {
-        padding-top: 2.5rem;
-      }
-      .text-center {
-        text-align: center;
-      }
-      .text-lg {
-        font-size: 1.125rem;
-        line-height: 1.75rem;
-      }
-      .text-base {
-        font-size: 1rem;
-        line-height: 1.5rem;
-      }
-      .text-sm {
-        font-size: 0.875rem;
-        line-height: 1.25rem;
-      }
-      .text-4xl {
-        font-size: 2.25rem;
-        line-height: 2.5rem;
-      }
-      .text-3xl {
-        font-size: 1.875rem;
-        line-height: 2.25rem;
-      }
-      .text-2xl {
-        font-size: 1.5rem;
-        line-height: 2rem;
-      }
-      .text-xl {
-        font-size: 1.25rem;
-        line-height: 1.75rem;
-      }
-      .text-xs {
-        font-size: 0.75rem;
-        line-height: 1rem;
-      }
-      .font-bold {
-        font-weight: 700;
-      }
-      .font-semibold {
-        font-weight: 600;
-      }
-      .font-medium {
-        font-weight: 500;
-      }
-      .uppercase {
-        text-transform: uppercase;
-      }
-      .leading-relaxed {
-        line-height: 1.625;
-      }
-      .text-primary {
-        --tw-text-opacity: 1;
-        color: rgb(20 184 166 / var(--tw-text-opacity));
-      }
-      .text-dark {
-        --tw-text-opacity: 1;
-        color: rgb(15 23 42 / var(--tw-text-opacity));
-      }
-      .text-secondary,
-      .text-slate-500 {
-        --tw-text-opacity: 1;
-        color: rgb(100 116 139 / var(--tw-text-opacity));
-      }
-      .text-white {
-        --tw-text-opacity: 1;
-        color: rgb(255 255 255 / var(--tw-text-opacity));
-      }
-      .text-slate-300 {
-        --tw-text-opacity: 1;
-        color: rgb(203 213 225 / var(--tw-text-opacity));
-      }
-      .text-pink-500 {
-        --tw-text-opacity: 1;
-        color: rgb(236 72 153 / var(--tw-text-opacity));
-      }
-      .text-sky-500 {
-        --tw-text-opacity: 1;
-        color: rgb(14 165 233 / var(--tw-text-opacity));
-      }
-      .opacity-60 {
-        opacity: 0.6;
-      }
-      .shadow-lg {
-        --tw-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
-        --tw-shadow-colored:
-          0 10px 15px -3px var(--tw-shadow-color),
-          0 4px 6px -4px var(--tw-shadow-color);
-      }
-      .shadow-lg,
-      .shadow-md {
-        box-shadow:
-          var(--tw-ring-offset-shadow, 0 0 #0000),
-          var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-      }
-      .shadow-md {
-        --tw-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -2px #0000001a;
-        --tw-shadow-colored:
-          0 4px 6px -1px var(--tw-shadow-color),
-          0 2px 4px -2px var(--tw-shadow-color);
-      }
-      .grayscale {
-        --tw-grayscale: grayscale(100%);
-        filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast)
-          var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert)
-          var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
-      }
-      .transition {
-        transition-property:
-          color,
-          background-color,
-          border-color,
-          fill,
-          stroke,
-          opacity,
-          box-shadow,
-          transform,
-          filter,
-          -webkit-text-decoration-color,
-          -webkit-backdrop-filter;
-        transition-property:
-          color, background-color, border-color, text-decoration-color, fill,
-          stroke, opacity, box-shadow, transform, filter, backdrop-filter;
-        transition-property:
-          color,
-          background-color,
-          border-color,
-          text-decoration-color,
-          fill,
-          stroke,
-          opacity,
-          box-shadow,
-          transform,
-          filter,
-          backdrop-filter,
-          -webkit-text-decoration-color,
-          -webkit-backdrop-filter;
-        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-        transition-duration: 0.15s;
-      }
-      .duration-300 {
-        transition-duration: 0.3s;
-      }
-      .duration-500 {
-        transition-duration: 0.5s;
-      }
-      .ease-in-out {
-        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-      }
-      body {
-        font-family: Inter, sans-serif;
-      }
-      .navbar-fixed {
-        position: fixed;
-        z-index: 9999;
-        background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-        --tw-bg-opacity: 0.7;
-        --tw-backdrop-blur: blur(5px);
-        -webkit-backdrop-filter: var(--tw-backdrop-blur)
-          var(--tw-backdrop-brightness) var(--tw-backdrop-contrast)
-          var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate)
-          var(--tw-backdrop-invert) var(--tw-backdrop-opacity)
-          var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
-        backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness)
-          var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale)
-          var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert)
-          var(--tw-backdrop-opacity) var(--tw-backdrop-saturate)
-          var(--tw-backdrop-sepia);
-      }
-      .dark .navbar-fixed {
-        background-color: rgb(15 23 42 / var(--tw-bg-opacity));
-        --tw-bg-opacity: 0.5;
-      }
-      .navbar-fixed {
-        box-shadow: inset 0 -1px 0 0 #0003;
-      }
-      .hamburger-line {
-        margin-top: 0.4rem;
-        margin-bottom: 0.4rem;
-        display: block;
-        height: 2px;
-        width: 30px;
-        --tw-bg-opacity: 1;
-        background-color: rgb(15 23 42 / var(--tw-bg-opacity));
-      }
-      .dark .hamburger-line {
-        --tw-bg-opacity: 1;
-        background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-      }
-      .hamburger-active > span:first-child {
-        --tw-rotate: 45deg;
-      }
-      .hamburger-active > span:first-child,
-      .hamburger-active > span:nth-child(2) {
-        transform: translate(var(--tw-translate-x), var(--tw-translate-y))
-          rotate(var(--tw-rotate)) skewX(var(--tw-skew-x))
-          skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x))
-          scaleY(var(--tw-scale-y));
-      }
-      .hamburger-active > span:nth-child(2) {
-        --tw-scale-x: 0;
-        --tw-scale-y: 0;
-      }
-      .hamburger-active > span:nth-child(3) {
-        --tw-rotate: -45deg;
-      }
-      #dark-toggle:checked ~ label div.toggle-circle,
-      .hamburger-active > span:nth-child(3) {
-        transform: translate(var(--tw-translate-x), var(--tw-translate-y))
-          rotate(var(--tw-rotate)) skewX(var(--tw-skew-x))
-          skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x))
-          scaleY(var(--tw-scale-y));
-      }
-      #dark-toggle:checked ~ label div.toggle-circle {
-        --tw-translate-x: 0.75rem;
-      }
-      @-webkit-keyframes pulse {
-        50% {
-          opacity: 0.5;
-        }
-      }
-      @keyframes pulse {
-        50% {
-          opacity: 0.5;
-        }
-      }
-      .hover\:animate-pulse:hover {
-        -webkit-animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-      }
-      .hover\:border-primary:hover {
-        --tw-border-opacity: 1;
-        border-color: rgb(20 184 166 / var(--tw-border-opacity));
-      }
-      .hover\:bg-primary:hover {
-        --tw-bg-opacity: 1;
-        background-color: rgb(20 184 166 / var(--tw-bg-opacity));
-      }
-      .hover\:text-white:hover {
-        --tw-text-opacity: 1;
-        color: rgb(255 255 255 / var(--tw-text-opacity));
-      }
-      .hover\:text-primary:hover {
-        --tw-text-opacity: 1;
-        color: rgb(20 184 166 / var(--tw-text-opacity));
-      }
-      .hover\:opacity-80:hover {
-        opacity: 0.8;
-      }
-      .hover\:opacity-100:hover {
-        opacity: 1;
-      }
-      .hover\:shadow-lg:hover {
-        --tw-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
-        --tw-shadow-colored:
-          0 10px 15px -3px var(--tw-shadow-color),
-          0 4px 6px -4px var(--tw-shadow-color);
-        box-shadow:
-          var(--tw-ring-offset-shadow, 0 0 #0000),
-          var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-      }
-      .hover\:grayscale-0:hover {
-        --tw-grayscale: grayscale(0);
-        filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast)
-          var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert)
-          var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
-      }
-      .focus\:border-primary:focus {
-        --tw-border-opacity: 1;
-        border-color: rgb(20 184 166 / var(--tw-border-opacity));
-      }
-      .focus\:outline-none:focus {
-        outline: 2px solid #0000;
-        outline-offset: 2px;
-      }
-      .focus\:ring-1:focus {
-        --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0
-          var(--tw-ring-offset-width) var(--tw-ring-offset-color);
-        --tw-ring-shadow: var(--tw-ring-inset) 0 0 0
-          calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
-        box-shadow:
-          var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
-          var(--tw-shadow, 0 0 #0000);
-      }
-      .focus\:ring-primary:focus {
-        --tw-ring-opacity: 1;
-        --tw-ring-color: rgb(20 184 166 / var(--tw-ring-opacity));
-      }
-      .group:hover .group-hover\:text-primary {
-        --tw-text-opacity: 1;
-        color: rgb(20 184 166 / var(--tw-text-opacity));
-      }
-      .dark .dark\:bg-dark {
-        --tw-bg-opacity: 1;
-        background-color: rgb(15 23 42 / var(--tw-bg-opacity));
-      }
-      .dark .dark\:bg-slate-800 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(30 41 59 / var(--tw-bg-opacity));
-      }
-      .dark .dark\:bg-slate-300 {
-        --tw-bg-opacity: 1;
-        background-color: rgb(203 213 225 / var(--tw-bg-opacity));
-      }
-      .dark .dark\:text-white {
-        --tw-text-opacity: 1;
-        color: rgb(255 255 255 / var(--tw-text-opacity));
-      }
-      .dark .dark\:text-dark {
-        --tw-text-opacity: 1;
-        color: rgb(15 23 42 / var(--tw-text-opacity));
-      }
-      .dark .dark\:shadow-slate-500 {
-        --tw-shadow-color: #64748b;
-        --tw-shadow: var(--tw-shadow-colored);
-      }
-      @media (min-width: 640px) {
-        .sm\:text-4xl {
-          font-size: 2.25rem;
-          line-height: 2.5rem;
-        }
-      }
-      @media (min-width: 768px) {
-        .md\:w-1\/2 {
-          width: 50%;
-        }
-        .md\:w-1\/3 {
-          width: 33.333333%;
-        }
-        .md\:scale-125 {
-          --tw-scale-x: 1.25;
-          --tw-scale-y: 1.25;
-          transform: translate(var(--tw-translate-x), var(--tw-translate-y))
-            rotate(var(--tw-rotate)) skewX(var(--tw-skew-x))
-            skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x))
-            scaleY(var(--tw-scale-y));
-        }
-        .md\:text-xl {
-          font-size: 1.25rem;
-          line-height: 1.75rem;
-        }
-        .md\:text-lg {
-          font-size: 1.125rem;
-          line-height: 1.75rem;
-        }
-      }
-      @media (min-width: 1024px) {
-        .lg\:static {
-          position: static;
-        }
-        .lg\:right-0 {
-          right: 0;
-        }
-        .lg\:mx-6 {
-          margin-left: 1.5rem;
-          margin-right: 1.5rem;
-        }
-        .lg\:mx-auto {
-          margin-left: auto;
-          margin-right: auto;
-        }
-        .lg\:mt-0 {
-          margin-top: 0;
-        }
-        .lg\:mt-9 {
-          margin-top: 2.25rem;
-        }
-        .lg\:block {
-          display: block;
-        }
-        .lg\:flex {
-          display: flex;
-        }
-        .lg\:hidden {
-          display: none;
-        }
-        .lg\:w-1\/2 {
-          width: 50%;
-        }
-        .lg\:w-2\/3 {
-          width: 66.666667%;
-        }
-        .lg\:max-w-full {
-          max-width: 100%;
-        }
-        .lg\:rounded-none {
-          border-radius: 0;
-        }
-        .lg\:bg-transparent {
-          background-color: initial;
-        }
-        .lg\:pt-10 {
-          padding-top: 2.5rem;
-        }
-        .lg\:text-5xl {
-          font-size: 3rem;
-          line-height: 1;
-        }
-        .lg\:text-2xl {
-          font-size: 1.5rem;
-          line-height: 2rem;
-        }
-        .lg\:text-4xl {
-          font-size: 2.25rem;
-          line-height: 2.5rem;
-        }
-        .lg\:text-lg {
-          font-size: 1.125rem;
-          line-height: 1.75rem;
-        }
-        .lg\:text-3xl {
-          font-size: 1.875rem;
-          line-height: 2.25rem;
-        }
-        .lg\:shadow-none {
-          --tw-shadow: 0 0 #0000;
-          --tw-shadow-colored: 0 0 #0000;
-          box-shadow:
-            var(--tw-ring-offset-shadow, 0 0 #0000),
-            var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-        }
-        .dark .lg\:dark\:bg-transparent {
-          background-color: initial;
-        }
-      }
-      @media (min-width: 1280px) {
-        .xl\:mx-auto {
-          margin-left: auto;
-          margin-right: auto;
-        }
-        .xl\:mx-8 {
-          margin-left: 2rem;
-          margin-right: 2rem;
-        }
-        .xl\:w-10\/12 {
-          width: 83.333333%;
-        }
-        .xl\:w-1\/3 {
-          width: 33.333333%;
-        }
-      }
-    </style>
-    <script>
-      if (
-        localStorage.theme === "dark" ||
-        (!("theme" in localStorage) &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches)
-      ) {
-        document.documentElement.classList.add("dark");
-      } else {
-        document.documentElement.classList.remove("dark");
-      }
-    </script>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <!-- Header Start -->
@@ -1229,7 +131,7 @@
             </p>
 
             <a
-              href="#"
+              href="#contact"
               class="rounded-full bg-primary py-3 px-8 text-base font-semibold text-white transition duration-300 ease-in-out hover:opacity-80 hover:shadow-lg"
               >Hubungi Saya</a
             >
@@ -1255,7 +157,7 @@
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <path
-                    fill="#14b8a6"
+                    fill="#f97316"
                     d="M47.4,-51C59.2,-35.6,65.1,-17.8,63.4,-1.7C61.7,14.5,52.6,28.9,40.8,36.6C28.9,44.2,14.5,45,-2,47C-18.4,49,-36.8,52.1,-45.4,44.5C-53.9,36.8,-52.5,18.4,-51.2,1.3C-49.9,-15.8,-48.7,-31.7,-40.2,-47.1C-31.7,-62.4,-15.8,-77.3,1,-78.3C17.8,-79.2,35.6,-66.3,47.4,-51Z"
                     transform="translate(100 100) scale(1.1)"
                   />
@@ -1432,7 +334,7 @@
             data-aos-duration="1000"
           >
             <div class="overflow-hidden rounded-md shadow-md">
-              <img src="Bindes.jpeg" alt="Bindes" width="w-full" />
+              <img src="Bindes.jpeg" alt="Bindes" class="w-full" />
             </div>
             <h3
               class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white"
@@ -1452,7 +354,7 @@
             data-aos-delay="200"
           >
             <div class="overflow-hidden rounded-md shadow-md">
-              <img src="Lomba.JPG" alt="Lomba" width="w-full" />
+              <img src="Lomba.JPG" alt="Lomba" class="w-full" />
             </div>
             <h3
               class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white"
@@ -1472,7 +374,7 @@
             data-aos-delay="400"
           >
             <div class="overflow-hidden rounded-md shadow-md">
-              <img src="Ldko.jpeg" alt="LDKO" width="w-full" />
+              <img src="Ldko.jpeg" alt="LDKO" class="w-full" />
             </div>
             <h3
               class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white"
@@ -1492,7 +394,7 @@
             data-aos-delay="600"
           >
             <div class="overflow-hidden rounded-md shadow-md">
-              <img src="Sahur.jpeg" alt="Sahur" width="w-full" />
+              <img src="Sahur.jpeg" alt="Sahur" class="w-full" />
             </div>
             <h3
               class="mt-5 mb-3 text-xl font-semibold text-dark dark:text-white"
@@ -1561,8 +463,8 @@
               Tulisan Terkini dari Kami
             </h2>
             <p class="text-md font-medium text-secondary md:text-lg">
-              Baca artikel dan berita terbaru seputar dunia keperawatan,
-              kesehatan, dan kegiatan mahasiswa.
+              Baca artikel dan panduan seputar pengalaman kepanitiaan,
+              dokumentasi, serta pengembangan website modern.
             </p>
           </div>
         </div>
@@ -1577,25 +479,31 @@
               class="mb-10 overflow-hidden rounded-xl bg-white shadow-lg dark:bg-slate-800"
             >
               <img
-                src="download.jpeg"
-                alt="Tips Karir Perawat"
-                class="w-full"
+                src="artikel-operator.jpg"
+                alt="Jadi Operator Acara"
+                class="w-full article-thumb"
               />
               <div class="py-8 px-6">
+                <div class="mb-2 flex items-center text-xs font-semibold text-primary">
+                  <svg class="article-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  <span>vMix &amp; OBS Studio</span>
+                </div>
                 <h3>
                   <a
-                    href="#"
-                    class="mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
-                    >Tips Memulai Karir Sebagai Perawat Profesional</a
+                    href="#blog"
+                    data-article="operator"
+                    class="article-open mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
+                    >Jadi Operator: Peran Krusial di Balik Layar Acara</a
                   >
                 </h3>
                 <p class="mb-6 text-base font-medium text-secondary">
-                  Beberapa tips dan trik untuk mahasiswa keperawatan yang akan
-                  memasuki dunia kerja.
+                  Panduan mudah jadi operator acara pakai vMix dan OBS untuk
+                  mengatur layar proyektor, Zoom, suara, sampai live YouTube.
                 </p>
                 <a
-                  href="#"
-                  class="rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
+                  href="#blog"
+                  data-article="operator"
+                  class="article-open rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
                   >Baca Selengkapnya</a
                 >
               </div>
@@ -1611,25 +519,31 @@
               class="mb-10 overflow-hidden rounded-xl bg-white shadow-lg dark:bg-slate-800"
             >
               <img
-                src="download (1).jpeg"
-                alt="Teknologi Kesehatan"
-                class="w-full"
+                src="artikel-pdd.jpg"
+                alt="Jadi PDD"
+                class="w-full article-thumb"
               />
               <div class="py-8 px-6">
+                <div class="mb-2 flex items-center text-xs font-semibold text-primary">
+                  <svg class="article-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                  <span>Canva &amp; CapCut</span>
+                </div>
                 <h3>
                   <a
-                    href="#"
-                    class="mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
-                    >Peran Teknologi dalam Dunia Keperawatan</a
+                    href="#blog"
+                    data-article="pdd"
+                    class="article-open mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
+                    >Jadi PDD: Serunya Mengurus Publikasi, Dekorasi & Dokumentasi</a
                   >
                 </h3>
                 <p class="mb-6 text-base font-medium text-secondary">
-                  Bagaimana teknologi modern membantu para perawat dalam
-                  memberikan pelayanan terbaik.
+                  Panduan praktis divisi PDD memakai Canva untuk bikin poster
+                  serta CapCut untuk mengedit video dokumentasi acara.
                 </p>
                 <a
-                  href="#"
-                  class="rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
+                  href="#blog"
+                  data-article="pdd"
+                  class="article-open rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
                   >Baca Selengkapnya</a
                 >
               </div>
@@ -1644,22 +558,32 @@
             <div
               class="mb-10 overflow-hidden rounded-xl bg-white shadow-lg dark:bg-slate-800"
             >
-              <img src="download (2).jpeg" alt="health" class="w-full" />
+              <img
+                src="artikel-antigravity.jpg"
+                alt="Cara Membuat Web Menggunakan Antigravity"
+                class="w-full article-thumb"
+              />
               <div class="py-8 px-6">
+                <div class="mb-2 flex items-center text-xs font-semibold text-primary">
+                  <svg class="article-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                  <span>Antigravity, VS Code &amp; AI</span>
+                </div>
                 <h3>
                   <a
-                    href="#"
-                    class="mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
-                    >Menjaga Kesehatan Mental di Tengah Kesibukan</a
+                    href="#blog"
+                    data-article="antigravity"
+                    class="article-open mb-3 block truncate text-xl font-semibold text-dark hover:text-primary dark:text-white"
+                    >Cara Membuat Web dengan Antigravity &amp; AI Editor Lain</a
                   >
                 </h3>
                 <p class="mb-6 text-base font-medium text-secondary">
-                  Pentingnya menjaga keseimbangan antara studi, organisasi, dan
-                  kesehatan mental.
+                  Panduan lengkap bikin website dari buka kode editor &amp; AI,
+                  sambungkan database, sampai upload ke hosting gratis.
                 </p>
                 <a
-                  href="#"
-                  class="rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
+                  href="#blog"
+                  data-article="antigravity"
+                  class="article-open rounded-lg bg-primary py-2 px-4 text-sm font-medium text-white hover:opacity-80"
                   >Baca Selengkapnya</a
                 >
               </div>
@@ -1669,6 +593,31 @@
       </div>
     </section>
     <!-- Blog Section End -->
+
+    <!-- Article Modal Start -->
+    <div id="article-modal" class="article-modal hidden">
+      <div class="article-modal-card bg-white dark:bg-slate-800">
+        <div class="article-modal-header">
+          <h3
+            id="article-modal-title"
+            class="text-xl font-bold text-dark dark:text-white"
+          ></h3>
+          <button
+            type="button"
+            id="article-modal-close"
+            class="article-modal-close text-secondary hover:text-primary"
+            aria-label="Tutup artikel"
+          >
+            &times;
+          </button>
+        </div>
+        <div
+          id="article-modal-body"
+          class="article-modal-body text-base text-secondary dark:text-slate-300"
+        ></div>
+      </div>
+    </div>
+    <!-- Article Modal End -->
 
     <!-- Contact Section Start -->
     <section id="contact" class="pt-36 pb-32 dark:bg-slate-800">
@@ -1707,6 +656,7 @@
                 id="name"
                 class="w-full rounded-md bg-slate-200 p-3 text-dark focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 name="nama"
+                required
               />
             </div>
             <div class="mb-8 w-full px-4">
@@ -1718,6 +668,7 @@
                 id="email"
                 class="w-full rounded-md bg-slate-200 p-3 text-dark focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 name="email"
+                required
               />
             </div>
             <div class="mb-8 w-full px-4">
@@ -1728,6 +679,7 @@
                 id="message"
                 class="h-32 w-full rounded-md bg-slate-200 p-3 text-dark focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 name="pesan"
+                required
               ></textarea>
             </div>
             <div
@@ -1799,7 +751,7 @@
             <ul class="text-slate-300">
               <li>
                 <a
-                  href="#"
+                  href="#blog"
                   class="mb-3 inline-block text-base hover:text-primary"
                   >Programming</a
                 >
@@ -1982,96 +934,6 @@
     <!-- Back to top End -->
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init({ mirror: true });
-    </script>
-
-    <script>
-      // Navbar Fixed
-      window.onscroll = function () {
-        const header = document.querySelector("header");
-        const fixedNav = header.offsetTop;
-        const toTop = document.querySelector("#to-top");
-
-        if (window.pageYOffset > fixedNav) {
-          header.classList.add("navbar-fixed");
-          toTop.classList.remove("hidden");
-          toTop.classList.add("flex");
-        } else {
-          header.classList.remove("navbar-fixed");
-          toTop.classList.remove("flex");
-          toTop.classList.add("hidden");
-        }
-      };
-
-      // Hamburger
-      const hamburger = document.querySelector("#hamburger");
-      const navMenu = document.querySelector("#nav-menu");
-
-      hamburger.addEventListener("click", function () {
-        hamburger.classList.toggle("hamburger-active");
-        navMenu.classList.toggle("hidden");
-      });
-
-      // Klik di luar hamburger
-      window.addEventListener("click", function (e) {
-        if (e.target != hamburger && e.target != navMenu) {
-          hamburger.classList.remove("hamburger-active");
-          navMenu.classList.add("hidden");
-        }
-      });
-
-      // Darkmode toggle
-      const darkToggle = document.querySelector("#dark-toggle");
-      const html = document.querySelector("html");
-
-      darkToggle.addEventListener("click", function () {
-        if (darkToggle.checked) {
-          html.classList.add("dark");
-          localStorage.theme = "dark";
-        } else {
-          html.classList.remove("dark");
-          localStorage.theme = "light";
-        }
-      });
-
-      // pindahkan posisi toggle sesuai mode
-      if (
-        localStorage.theme === "dark" ||
-        (!("theme" in localStorage) &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches)
-      ) {
-        darkToggle.checked = true;
-      } else {
-        darkToggle.checked = false;
-      }
-
-      const scriptURL =
-        "https://script.google.com/macros/s/AKfycbyGiS-q2P_FlPX337FB0iBSu5nYva-M_7iFa2U2MRCm3Ai8juhfmcrwwOVG6KYSZ4Q7JA/exec";
-      const form = document.forms["BEM Contact form"];
-      const btnKirim = document.querySelector(".btn-kirim");
-      const btnLoading = document.querySelector(".btn-loading");
-      const successAlert = document.querySelector("#success-alert");
-
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        // Tampilkan tombol loading, sembunyikan tombol kirim
-        btnLoading.classList.toggle("hidden");
-        btnKirim.classList.toggle("hidden");
-
-        fetch(scriptURL, { method: "POST", body: new FormData(form) })
-          .then((response) => {
-            // Tampilkan kembali tombol kirim, sembunyikan tombol loading
-            btnLoading.classList.toggle("hidden");
-            btnKirim.classList.toggle("hidden");
-            // Tampilkan alert sukses
-            successAlert.classList.remove("hidden");
-            // Reset form
-            form.reset();
-            console.log("Success!", response);
-          })
-          .catch((error) => console.error("Error!", error.message));
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
