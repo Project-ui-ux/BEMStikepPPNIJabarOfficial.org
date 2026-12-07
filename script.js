@@ -108,7 +108,6 @@ form.addEventListener("submit", async (e) => {
     access_key: WEB3FORMS_ACCESS_KEY,
     subject: "Pesan Baru dari Website BEM STIKep PPNI Jabar",
     from_name: "Website BEM STIKep PPNI Jabar",
-    replyto: formData.get("email"),
     nama: formData.get("nama"),
     email: formData.get("email"),
     pesan: formData.get("pesan"),
@@ -134,7 +133,7 @@ form.addEventListener("submit", async (e) => {
     console.log("Success!", result);
   } catch (error) {
     console.error("Error!", error.message);
-    alert("Maaf, terjadi kesalahan saat mengirim pesan. Silakan coba lagi.");
+    alert("Maaf, terjadi kesalahan saat mengirim pesan: " + error.message);
   } finally {
     btnLoading.classList.add("hidden");
     btnKirim.classList.remove("hidden");
