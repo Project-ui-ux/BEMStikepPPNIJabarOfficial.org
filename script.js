@@ -108,9 +108,10 @@ form.addEventListener("submit", async (e) => {
     access_key: WEB3FORMS_ACCESS_KEY,
     subject: "Pesan Baru dari Website BEM STIKep PPNI Jabar",
     from_name: "Website BEM STIKep PPNI Jabar",
-    nama: formData.get("nama"),
+    name: formData.get("nama"),
     email: formData.get("email"),
-    pesan: formData.get("pesan"),
+    message: formData.get("pesan"),
+    botcheck: false,
   };
 
   try {
